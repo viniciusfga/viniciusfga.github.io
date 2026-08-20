@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinícius - Portfólio</title>
+    <style>
+        :root {
+            --bg-color: #0d0e15;
+            --text-color: #e0e2ea;
+            --cyan: #00f0ff;
+            --pink: #ff007f;
+            --purple: #9d00ff;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 600px;
+            padding: 2rem;
+            border-left: 2px solid var(--cyan);
+            background: linear-gradient(to right, rgba(157, 0, 255, 0.05), transparent);
+        }
+
+        h1 {
+            color: var(--pink);
+            font-size: 2.5rem;
+            margin-bottom: 0.2rem;
+            text-shadow: 0 0 10px rgba(255, 0, 127, 0.3);
+        }
+
+        .subtitle {
+            color: var(--cyan);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--purple);
+            font-size: 1.5rem;
+            margin-top: 2rem;
+            border-bottom: 1px solid rgba(157, 0, 255, 0.3);
+            padding-bottom: 0.5rem;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 1rem;
+        }
+
+        li strong {
+            color: var(--cyan);
+        }
+
+        .links {
+            margin-top: 2rem;
+            display: flex;
+            gap: 1rem;
+        }
+
+        a {
+            color: var(--pink);
+            text-decoration: none;
+            border: 1px solid var(--pink);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            background-color: var(--pink);
+            color: var(--bg-color);
+            box-shadow: 0 0 15px rgba(255, 0, 127, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Vinícius</h1>
+        <div class="subtitle">Sistemas de Informação | IF Goiano</div>
+        
+        <p>Desenvolvedor focado em arquitetura de software, visão computacional e inteligência artificial rodando localmente.</p>
+
+        <section>
+            <h2>Projetos em Destaque</h2>
+            <ul>
+                <li><strong>ViCamp:</strong> Arquitetura e metodologia para monitoramento inteligente de safras usando redes neurais convolucionais (CNNs).</li>
+                <li><strong>Agrofence:</strong> Desenvolvimento de sistema para cercas virtuais em pecuária, integrando FastAPI e Flutter.</li>
+                <li><strong>Bible Journey:</strong> Documentação de software, Clean Architecture e modelagem C4 para aplicativo móvel.</li>
+            </ul>
+        </section>
+
+        <section class="links">
+            <a href="https://github.com/viniciusfga" target="_blank">GitHub</a>
+            <a href="#" target="_blank">LinkedIn</a>
+        </section>
+    </main>
+</body>
+</html>
