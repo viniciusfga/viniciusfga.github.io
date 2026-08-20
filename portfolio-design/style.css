@@ -1,0 +1,10 @@
+/* ==========================================================================
+   VINÍCIUS ARAÚJO — Design & Comunicação Visual
+   Modular CSS Architecture (Dividido em 5 partes na pasta css/)
+   ========================================================================== */
+
+@import url("css/variables.css");
+@import url("css/base.css");
+@import url("css/layout.css");
+@import url("css/components.css");
+@import url("css/sections.css");

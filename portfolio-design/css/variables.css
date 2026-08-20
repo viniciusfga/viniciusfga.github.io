@@ -1,0 +1,68 @@
+/* ==========================================================================
+   VARIABLES & DESIGN TOKENS (WHITE THEME & CLEAN TECH AESTHETICS)
+   ========================================================================== */
+
+:root {
+  /* Cor principal / destaque */
+  --primary: #2f9e41;
+  --primary-rgb: 47, 158, 65;
+  --primary-light: #eaf7ec;
+  --primary-dark: #248135;
+  --lime: var(--primary); /* alias de compatibilidade */
+
+  /* Paleta neutra e suporte */
+  --white: #ffffff;
+  --bg-subtle: #f8fafc;
+  --cream: #ffffff;
+  --ink: #111827;
+  --ink-secondary: #374151;
+  --muted: #64748b;
+  --light-muted: #94a3b8;
+  --panel: #0f172a;
+  --line: rgba(16, 16, 16, .08);
+
+  /* Variáveis de tema */
+  --bg: #ffffff;
+  --bg-rgb: 255, 255, 255;
+  --text: var(--ink);
+  --text-muted: var(--muted);
+
+  /* Cards e superfícies */
+  --card-bg: #ffffff;
+  --card-border: rgba(16, 16, 16, .08);
+  --card-border-hover: rgba(47, 158, 65, .5);
+  --card-shadow: 0 4px 20px rgba(0, 0, 0, .03);
+  --card-shadow-hover: 0 14px 34px rgba(47, 158, 65, .12);
+
+  /* Cores de acento adicionais */
+  --coral: #ef4444;
+  --violet: #8b5cf6;
+  --blue: #2563eb;
+  --amber: #f59e0b;
+}
+
+/* Transições suaves de tema */
+body,
+nav,
+.status-badge,
+.about-tag,
+.skill-tag,
+.btn,
+.proj-item,
+.skill-row,
+section {
+  transition: background-color .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+/* Seleção de texto */
+::selection {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+#projects ::selection,
+#stack ::selection,
+#contact ::selection {
+  background: var(--primary);
+  color: #ffffff;
+}

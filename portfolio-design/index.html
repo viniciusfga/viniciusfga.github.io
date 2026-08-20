@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vinícius Araújo — Design &amp; Comunicação Visual</title>
+  <meta name="description"
+    content="Portfólio de Vinícius Araújo com projetos de design, identidade visual, UI/UX e comunicação visual.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Chakra+Petch:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+
+<body>
+  <canvas id="particlesCanvas" aria-hidden="true"></canvas>
+
+  <div id="scrollProgress" class="scroll-progress"></div>
+
+  <!-- ============================== NAV ============================== -->
+  <nav id="mainNav">
+    <a href="#hero" class="brand" style="text-decoration: none; color: inherit">VINICIUS.FGA</a>
+
+    <button id="navToggle" class="nav-toggle" aria-label="Abrir menu" aria-expanded="false"
+      aria-controls="mainNavLinks">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="navlinks" id="mainNavLinks">
+      <a href="#about">SOBRE</a>
+      <a href="#projects">PROJETOS</a>
+      <a href="#stack">HABILIDADES</a>
+      <a href="#contact">CONTATO</a>
+    </div>
+
+    <div class="nav-controls">
+      <div class="status-badge">
+        <span class="dot"></span><span>DISPONÍVEL PARA ESTÁGIO</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================== HERO ============================== -->
+  <section class="hero" id="hero">
+    <div>
+      <div class="eyebrow">DESIGN • UI/UX • IDENTIDADE VISUAL</div>
+      <h1>DESIGNER &amp;<br><span class="hl">COMUNICAÇÃO VISUAL</span></h1>
+      <p class="lead">Crio identidades visuais, interfaces e experiências digitais combinando design, tecnologia e
+        comunicação com foco em consistência e clareza.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn fill">VER PROJETOS →</a>
+        <a href="#about" class="btn ghost">SOBRE MIM</a>
+      </div>
+    </div>
+
+    <div class="status-card">
+      <div class="hero-shapes" aria-hidden="true">
+        <span class="shape shape-circle-lg"></span>
+        <span class="shape shape-circle-sm"></span>
+        <span class="shape shape-ring"></span>
+        <span class="shape shape-square"></span>
+        <span class="shape shape-blob"></span>
+        <span class="shape shape-dot dot-1"></span>
+        <span class="shape shape-dot dot-2"></span>
+        <span class="shape shape-dot dot-3"></span>
+      </div>
+
+      <div class="hero-mark" aria-hidden="true">
+        <div class="hm-top">
+          <span>PORTFÓLIO</span>
+          <span>2026</span>
+        </div>
+        <div class="hm-initials">Vinicius <span> Araújo</span></div>
+        <div class="hm-bottom">
+          <div class="hm-rule"></div>
+          <span>Design · UI/UX · Identidade Visual</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SOBRE ============================== -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="eyebrow-row">
+        <span>/* um pouco sobre mim */</span><span>sobre o criador</span>
+      </div>
+      <h2>Sobre mim.</h2>
+
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p>Sou <b>Vinícius</b> e trabalho na interseção entre <span class="hl-word">design</span>, tecnologia e
+            comunicação visual.</p>
+          <p>Tenho interesse em criar identidades, interfaces, materiais gráficos e <span class="hl-word">experiências
+              digitais</span> que sejam visualmente consistentes e funcionais.</p>
+
+          <div class="about-tags">
+            <span class="about-tag">Figma</span>
+            <span class="about-tag">Fusion 360</span>
+            <span class="about-tag">Photoshop</span>
+            <span class="about-tag">Illustrator</span>
+            <span class="about-tag">After Effects</span>
+            <span class="about-tag">CapCut</span>
+            <span class="about-tag">Canva</span>
+            <span class="about-tag">UI/UX</span>
+            <span class="about-tag">Identidade Visual</span>
+          </div>
+        </div>
+
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="about-stat-k">foco</div>
+            <div class="about-stat-v">Design &amp; UI/UX</div>
+            <div class="about-stat-label">ÁREA PRINCIPAL</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-k">produção</div>
+            <div class="about-stat-v">Gráfica &amp; Motion</div>
+            <div class="about-stat-label">MATERIAIS</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-k">formato</div>
+            <div class="about-stat-v">Digital &amp; Impresso</div>
+            <div class="about-stat-label">ENTREGÁVEIS</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-k">status</div>
+            <div class="about-stat-v">Aberto a Projetos</div>
+            <div class="about-stat-label">DISPONIBILIDADE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== PROJETOS ============================== -->
+  <section id="projects">
+    <div class="section-inner reveal">
+      <div class="eyebrow-row">
+        <span>/* projetos selecionados */</span><span>trabalhos reais</span>
+      </div>
+      <h2>Projetos selecionados</h2>
+      <p class="desc">Identidades visuais, campanhas de social media, modelagem paramétrica 3D e interfaces digitais.
+      </p>
+
+      <div class="filter-row reveal">
+        <button class="filter-chip active" data-filter="ALL">TODOS</button>
+        <button class="filter-chip" data-filter="IDENTIDADE">LOGOS &amp; IDENTIDADE</button>
+        <button class="filter-chip" data-filter="STORIES">STORIES &amp; SOCIAL MEDIA</button>
+        <button class="filter-chip" data-filter="3D">MODELAGEM 3D</button>
+        <button class="filter-chip" data-filter="UIUX">UI/UX &amp; DIGITAL</button>
+      </div>
+    </div>
+
+    <!-- Grid de Projetos -->
+    <div class="proj-grid" id="projGrid">
+
+      <!-- PROJETO 1: VICom (Logo) -->
+      <article class="proj-item reveal tilt-card" data-tag="IDENTIDADE"
+        data-lightbox-title="VICom — Identidade Visual &amp; Branding" data-lightbox-category="IDENTIDADE VISUAL"
+        data-lightbox-tools="Illustrator · Photoshop · Vetor"
+        data-lightbox-desc="Desenvolvimento de identidade visual institucional e variações de marca para a VICom. Projeto focado em equilíbrio geométrico, versatilidade cromática e aplicação consistente em suportes digitais e impressos."
+        data-lightbox-gallery="logos/Logo VICom.png">
+        <div class="proj-cover contain-mode" tabindex="0" role="button" aria-label="Visualizar projeto VICom">
+          <img class="proj-img" src="logos/Logo VICom.png" alt="Logotipo VICom" loading="lazy" />
+          <div class="proj-cover-overlay">
+            <span class="proj-zoom-hint">Ver Detalhes</span>
+          </div>
+          <div class="tilt-glow"></div>
+        </div>
+        <div class="proj-body">
+          <div class="top-row">
+            <h3>VICom</h3>
+            <span class="proj-tag">IDENTIDADE</span>
+          </div>
+          <div class="tags">Illustrator · Photoshop · Vetor</div>
+          <p>Identidade visual institucional com curvas de precisão e composição vetorial de alto impacto.</p>
+          <div class="proj-bottom">
+            <button class="proj-btn-view" type="button">VISUALIZAR PROJETO →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 2: Quitutes L&E (Logo) -->
+      <article class="proj-item reveal tilt-card" data-tag="IDENTIDADE"
+        data-lightbox-title="Quitutes L&amp;E — Confeitaria &amp; Gastronomia"
+        data-lightbox-category="LOGOTIPO &amp; BRANDING" data-lightbox-tools="Illustrator · Branding · Tipografia"
+        data-lightbox-desc="Criação de logotipo para confeitaria artesanal, unindo tipografia fluida, elementos delicados e paleta visual suave voltada ao segmento gourmet e embalagens festivas."
+        data-lightbox-gallery="logos/Quitudes L&amp;E.png">
+        <div class="proj-cover contain-mode" tabindex="0" role="button" aria-label="Visualizar projeto Quitutes L&E">
+          <img class="proj-img" src="logos/Quitudes L&E.png" alt="Logotipo Quitutes L&E" loading="lazy" />
+          <div class="proj-cover-overlay">
+            <span class="proj-zoom-hint">Ver Detalhes</span>
+          </div>
+          <div class="tilt-glow"></div>
+        </div>
+        <div class="proj-body">
+          <div class="top-row">
+            <h3>Quitutes L&amp;E</h3>
+            <span class="proj-tag">IDENTIDADE</span>
+          </div>
+          <div class="tags">Illustrator · Branding · Tipografia</div>
+          <p>Identidade visual e logotipo para confeitaria artesanal com atmosfera elegante e acolhedora.</p>
+          <div class="proj-bottom">
+            <button class="proj-btn-view" type="button">VISUALIZAR PROJETO →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 3: Lawrense (Logo) -->
+      <article class="proj-item reveal tilt-card" data-tag="IDENTIDADE"
+        data-lightbox-title="Lawrense — Identidade Visual Corporativa" data-lightbox-category="IDENTIDADE VISUAL"
+        data-lightbox-tools="Photoshop · Illustrator · Design Gráfico"
+        data-lightbox-desc="Conceito e composição de marca corporativa Lawrense com contraste expressivo, presença institucional e legibilidade refinada."
+        data-lightbox-gallery="logos/lawrense.jpg">
+        <div class="proj-cover contain-mode" tabindex="0" role="button" aria-label="Visualizar projeto Lawrense">
+          <img class="proj-img" src="logos/lawrense.jpg" alt="Marca Lawrense" loading="lazy" />
+          <div class="proj-cover-overlay">
+            <span class="proj-zoom-hint">Ver Detalhes</span>
+          </div>
+          <div class="tilt-glow"></div>
+        </div>
+        <div class="proj-body">
+          <div class="top-row">
+            <h3>Lawrense</h3>
+            <span class="proj-tag">IDENTIDADE</span>
+          </div>
+          <div class="tags">Photoshop · Illustrator</div>
+          <p>Conceito de marca com presença sólida, equilíbrio composicional e contraste corporativo.</p>
+          <div class="proj-bottom">
+            <button class="proj-btn-view" type="button">VISUALIZAR PROJETO →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 4: Campanha Cursos ABS (Stories) -->
+      <article class="proj-item reveal tilt-card" data-tag="STORIES"
+        data-lightbox-title="Campanha de Cursos 2024 — ABS Treinamentos"
+        data-lightbox-category="STORIES &amp; SOCIAL MEDIA" data-lightbox-tools="Canva · Photoshop · Direção de Arte"
+        data-lightbox-desc="Série completa de peças em formato Stories (9:16) para a campanha oficial de cursos 2024 da ABS Treinamentos: Design Gráfico, Canva Criativo, CAD Técnico, Informática Essencial, Gestão Administrativa, Atendimento ao Cliente e Informática Kids."
+        data-lightbox-gallery="stories/abs/Design 2024.png,stories/abs/CANVA 2024.png,stories/abs/Cad 2024.png,stories/abs/Informática Essencial 2024.png,stories/abs/INFO. KIDS 2024.png,stories/abs/Gestão Administrativa 2024.png,stories/abs/Atendimento ao Cliente 2024.png">
+        <div class="proj-cover" tabindex="0" role="button" aria-label="Visualizar Campanha Cursos ABS 2024">
+          <img class="proj-img" src="stories/abs/Design 2024.png" alt="Curso Design 2024 - ABS" loading="lazy" />
+          <span class="proj-badge-count">7 artes</span>
+          <div class="proj-cover-overlay">
+            <span class="proj-zoom-hint">Abrir Galeria</span>
+          </div>
+          <div class="tilt-glow"></div>
+        </div>
+        <div class="proj-body">
+          <div class="top-row">
+            <h3>Campanha Cursos 2024</h3>
+            <span class="proj-tag">STORIES &amp; SOCIAL</span>
+          </div>
+          <div class="tags">Canva · Photoshop · Social Media</div>
+          <p>Coleção de peças verticais publicitárias para captação de alunos em múltiplos cursos e segmentos.</p>
+          <div class="proj-bottom">
+            <button class="proj-btn-view" type="button">EXPLORAR GALERIA (7 ARTES) →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 5: Frases & Engajamento ABS (Stories) -->
+      <article class="proj-item reveal tilt-card" data-tag="STORIES"
+        data-lightbox-title="Série Frases &amp; Engajamento — Redes Sociais"
+        data-lightbox-category="STORIES &amp; SOCIAL MEDIA" data-lightbox-tools="Canva · Photoshop · Tipografia"
+        data-lightbox-desc="Peças interativas e inspiracionais desenvolvidas para os canais da ABS Treinamentos, com foco em engajamento orgânico, valorização do aprendizado e conexão com o público jovem e profissional."
+        data-lightbox-gallery="stories/abs/Canva 2024 - Frase.png,stories/abs/Informática Essencial 2024 - Frase.png,stories/abs/Info. Kids 2024 - Frase.png">
+        <div class="proj-cover" tabindex="0" role="button" aria-label="Visualizar Série de Frases e Engajamento">
+          <img class="proj-img" src="stories/abs/Canva 2024 - Frase.png" alt="Story Frase Canva 2024" loading="lazy" />
+          <span class="proj-badge-count">3 artes</span>
+          <div class="proj-cover-overlay">
+            <span class="proj-zoom-hint">Abrir Galeria</span>
+          </div>
+          <div class="tilt-glow"></div>
+        </div>
+        <div class="proj-body">
+          <div class="top-row">
+            <h3>Frases &amp; Engajamento</h3>
+            <span class="proj-tag">STORIES &amp; SOCIAL</span>
+          </div>
+          <div class="tags">Canva · Photoshop · Tipografia</div>
+          <p>Layouts dinâmicos focados em retenção, mensagens inspiracionais e fortalecimento de marca.</p>
+          <div class="proj-bottom">
+            <button class="proj-btn-view" type="button">EXPLORAR GALERIA (3 ARTES) →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 6: Processo Seletivo IF (Stories) -->
+      <article class="proj-item reveal tilt-card" data-tag="STORIES"
+        data-lightbox-title="Processo Seletivo Cursos Técnicos — Instituto Federal"
+        data-lightbox-category="COMUNICAÇÃO INSTITUCIONAL" data-lightbox-tools="Photoshop · Design Editorial"
+        data-lightbox-desc="Material gráfico institucional de alta relevância para divulgação do Processo Seletivo de Cursos Técnicos Integrados e Concomitantes do Instituto Federal, com hierarquia clara e rigor visual."
+        data-lightbox-gallery="stories/if/Processo Seletivo - Cursos Técnicos.jpg">
+        <div class="proj-cover" tabindex="0" role="button" aria-label="Visualizar Processo Seletivo IF">
+          <img class="proj-img" src="stories/if/Processo Seletivo - Cursos Técnicos.jpg"
+            alt="Processo Seletivo Cursos Técnicos IF" loading="lazy" />
+          <div class="proj-cover-overlay">
+            <span class="proj-zoom-hint">Ver Detalhes</span>
+          </div>
+          <div class="tilt-glow"></div>
+        </div>
+        <div class="proj-body">
+          <div class="top-row">
+            <h3>Processo Seletivo IF</h3>
+            <span class="proj-tag">COMUNICAÇÃO IF</span>
+          </div>
+          <div class="tags">Photoshop · Design Editorial</div>
+          <p>Peça de comunicação visual oficial com hierarquia de informações e alinhamento institucional.</p>
+          <div class="proj-bottom">
+            <button class="proj-btn-view" type="button">VISUALIZAR PROJETO →</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJETO 7: Uniforme Técnico de Informática -->
+      <article class="proj-item reveal tilt-card" data-tag="IDENTIDADE"
+        data-lightbox-title="Uniforme Técnico de Informática" data-lightbox-category="Identidade Visual"
+        data-lightbox-tools="Photoshop"
+        data-lightbox-desc="Uniforme para o curso de técnico em informática, com design moderno e alinhado com a identidade visual do curso."
+        data-lightbox-gallery="uniforme/UNIFORME TI.png">
+        <div class="proj-cover" tabindex="0" role="button" aria-label="Visualizar Uniforme Técnico de Informática">
+          <img class="proj-img" src="uniforme/UNIFORME TI.png" alt="Uniforme Técnico de Informática" loading="lazy" />
+          <div class="proj-cover-overlay">
+            <span class="proj-zoom-hint">Visualizar Uniforme</span>
+          </div>
+          <div class="tilt-glow"></div>
+        </div>
+        <div class="proj-body">
+          <div class="top-row">
+            <h3>Uniforme Técnico de Informática</h3>
+            <span class="proj-tag">Identidade Visual</span>
+          </div>
+          <div class="tags">Photoshop</div>
+          <p>Uniforme para o curso de técnico em informática, com design moderno e alinhado com a identidade visual do
+            curso.</p>
+          <div class="proj-bottom">
+            <button class="proj-btn-view" type="button">VISUALIZAR PROJETO →</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <p class="filter-empty" id="filterEmpty" style="display: none">Nenhum projeto encontrado nesta categoria.</p>
+  </section>
+
+  <!-- ============================== HABILIDADES ============================== -->
+  <section id="stack">
+    <div class="section-inner reveal">
+      <div class="eyebrow-row">
+        <span>/* ferramentas que uso */</span><span>produção visual &amp; audiovisual</span>
+      </div>
+      <h2>Ferramentas &amp; Habilidades</h2>
+      <p class="desc">Da criação gráfica à produção audiovisual — o que uso no dia a dia para dar forma e consistência
+        às ideias.</p>
+
+      <p class="skills-legend">
+        Nível indicativo de prática e domínio com cada ferramenta.
+      </p>
+
+      <!-- Lista vertical com medidores visuais modernos de proficiência -->
+      <div class="skills-list reveal">
+        <div class="skill-row" data-level="75">
+          <div class="sk-left">
+            <span class="sk-icon">Ps</span>
+            <div class="sk-info">
+              <span class="sk-name">Photoshop</span>
+              <p class="sk-desc">Tratamento, ajuste, manipulação avançada e composição de imagens de alta resolução.</p>
+            </div>
+          </div>
+          <div class="sk-right">
+            <div class="sk-level-header">
+              <span class="sk-badge sk-badge-adv">Avançado</span>
+              <span class="sk-level-pct">75%</span>
+            </div>
+            <div class="sk-meter-bar">
+              <div class="sk-meter-fill" style="width: 90%"></div>
+            </div>
+            <div class="sk-meter-dots">
+              <span class="active"></span><span class="active"></span><span class="active"></span><span
+                class="active"></span><span class="active"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-row" data-level="60">
+          <div class="sk-left">
+            <span class="sk-icon">Ai</span>
+            <div class="sk-info">
+              <span class="sk-name">Illustrator</span>
+              <p class="sk-desc">Vetorização de precisão, ícones, logotipos e desenvolvimento de identidade visual.</p>
+            </div>
+          </div>
+          <div class="sk-right">
+            <div class="sk-level-header">
+              <span class="sk-badge sk-badge-int">Intermediário</span>
+              <span class="sk-level-pct">60%</span>
+            </div>
+            <div class="sk-meter-bar">
+              <div class="sk-meter-fill" style="width: 75%"></div>
+            </div>
+            <div class="sk-meter-dots">
+              <span class="active"></span><span class="active"></span><span class="active"></span><span
+                class="active"></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-row" data-level="100">
+          <div class="sk-left">
+            <span class="sk-icon">Cv</span>
+            <div class="sk-info">
+              <span class="sk-name">Canva</span>
+              <p class="sk-desc">Criação ágil de peças para redes sociais, apresentações, layouts editoriais e
+                carrosséis.</p>
+            </div>
+          </div>
+          <div class="sk-right">
+            <div class="sk-level-header">
+              <span class="sk-badge sk-badge-adv">Avançado</span>
+              <span class="sk-level-pct">100%</span>
+            </div>
+            <div class="sk-meter-bar">
+              <div class="sk-meter-fill" style="width: 100%"></div>
+            </div>
+            <div class="sk-meter-dots">
+              <span class="active"></span><span class="active"></span><span class="active"></span><span
+                class="active"></span><span class="active"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-row" data-level="70">
+          <div class="sk-left">
+            <span class="sk-icon">Cc</span>
+            <div class="sk-info">
+              <span class="sk-name">CapCut</span>
+              <p class="sk-desc">Vídeos dinâmicos para redes sociais (Reels/TikTok), legendas animadas e cortes rápidos.
+              </p>
+            </div>
+          </div>
+          <div class="sk-right">
+            <div class="sk-level-header">
+              <span class="sk-badge sk-badge-int">Intermediário</span>
+              <span class="sk-level-pct">70%</span>
+            </div>
+            <div class="sk-meter-bar">
+              <div class="sk-meter-fill" style="width: 70%"></div>
+            </div>
+            <div class="sk-meter-dots">
+              <span class="active"></span><span class="active"></span><span class="active"></span><span
+                class="active"></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-row" data-level="50">
+          <div class="sk-left">
+            <span class="sk-icon">Ae</span>
+            <div class="sk-info">
+              <span class="sk-name">After Effects</span>
+              <p class="sk-desc">Motion design, animações tipográficas, vinhetas e microinterações para interfaces.</p>
+            </div>
+          </div>
+          <div class="sk-right">
+            <div class="sk-level-header">
+              <span class="sk-badge sk-badge-int">Intermediário</span>
+              <span class="sk-level-pct">50%</span>
+            </div>
+            <div class="sk-meter-bar">
+              <div class="sk-meter-fill" style="width: 70%"></div>
+            </div>
+            <div class="sk-meter-dots">
+              <span class="active"></span><span class="active"></span><span class="active"></span><span
+                class="active"></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-row" data-level="80">
+          <div class="sk-left">
+            <span class="sk-icon">Fg</span>
+            <div class="sk-info">
+              <span class="sk-name">Figma</span>
+              <p class="sk-desc">Protótipos e Design de Interfaces</p>
+            </div>
+          </div>
+          <div class="sk-right">
+            <div class="sk-level-header">
+              <span class="sk-badge sk-badge-adv">Avançado</span>
+              <span class="sk-level-pct">80%</span>
+            </div>
+            <div class="sk-meter-bar">
+              <div class="sk-meter-fill" style="width: 70%"></div>
+            </div>
+            <div class="sk-meter-dots">
+              <span class="active"></span><span class="active"></span><span class="active"></span><span
+                class="active"></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-row" data-level="90">
+          <div class="sk-left">
+            <span class="sk-icon">Fs</span>
+            <div class="sk-info">
+              <span class="sk-name">Fusion 360</span>
+              <p class="sk-desc">Design paramétrico de peças e modelos 3D para impressão, prototipagem e manufatura.</p>
+            </div>
+          </div>
+          <div class="sk-right">
+            <div class="sk-level-header">
+              <span class="sk-badge sk-badge-adv">Avançado</span>
+              <span class="sk-level-pct">90%</span>
+            </div>
+            <div class="sk-meter-bar">
+              <div class="sk-meter-fill" style="width: 100%"></div>
+            </div>
+            <div class="sk-meter-dots">
+              <span class="active"></span><span class="active"></span><span class="active"></span><span
+                class="active"></span><span class="active"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Outras competências e ferramentas -->
+      <div class="skill-tags">
+        <span class="skill-tag">Figma</span>
+        <span class="skill-tag">UI/UX Design</span>
+        <span class="skill-tag">Design System</span>
+        <span class="skill-tag">Identidade Visual</span>
+        <span class="skill-tag">Vetorização</span>
+        <span class="skill-tag">Modelagem 3D</span>
+        <span class="skill-tag">Tipografia</span>
+        <span class="skill-tag">Branding</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== CONTATO ============================== -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="eyebrow-row">
+        <span>/* contato */</span><span>vamos criar algo?</span>
+      </div>
+      <h2>Vamos criar algo?</h2>
+      <div class="contact-grid reveal">
+        <div class="contact-left contact-fade">
+          <p style="font-size: 15px; line-height: 1.8; color: var(--muted); max-width: 380px;">
+            Tem um projeto em mente ou quer conversar sobre design e comunicação visual? Me mande uma mensagem, respondo
+            assim que possível.
+          </p>
+          <a href="mailto:viniciusfg.araujo@gmail.com">✉ viniciusfg.araujo@gmail.com</a>
+          <a href="https://github.com/viniciusfga" target="_blank">◐ github.com/viniciusfga</a>
+          <a href="https://linkedin.com/in/viniciusfga" target="_blank">◑ linkedin.com/in/viniciusfga</a>
+        </div>
+
+        <form id="contactForm" class="contact-fade">
+          <div class="field">
+            <label>NOME</label><input type="text" name="name" placeholder="Seu nome" required>
+          </div>
+          <div class="field">
+            <label>E-MAIL</label><input type="email" name="email" placeholder="seu@email.com" required>
+          </div>
+          <div class="field">
+            <label>ASSUNTO</label><input type="text" name="subject" placeholder="Assunto do projeto">
+          </div>
+          <div class="field">
+            <label>MENSAGEM</label><textarea name="message" placeholder="Conte mais sobre o projeto ou ideia..."
+              required></textarea>
+          </div>
+          <button type="submit" class="btn fill" style="width: fit-content; cursor: pointer">ENVIAR MENSAGEM →</button>
+          <p class="sent" style="display: none; font-size: 12px; color: var(--primary); font-weight: 700;"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer>VINÍCIUS ARAÚJO — DESIGN &amp; COMUNICAÇÃO VISUAL. 2026</footer>
+
+  <!-- ============================== LIGHTBOX MODAL ============================== -->
+  <div class="lightbox-modal" id="projLightbox" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Visualizador de Projeto">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Fechar visualizador">✕</button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Imagem anterior">‹</button>
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Próxima imagem">›</button>
+
+      <div class="lightbox-body">
+        <div class="lightbox-media-container">
+          <img id="lightboxImg" class="lightbox-img" src="" alt="Projeto ampliado" />
+        </div>
+
+        <div class="lightbox-info">
+          <div>
+            <div class="lightbox-meta">
+              <span class="proj-tag" id="lightboxTag">IDENTIDADE</span>
+              <span class="lightbox-tools" id="lightboxTools">Ferramentas</span>
+            </div>
+            <h3 id="lightboxTitle" class="lightbox-title">Título do Projeto</h3>
+            <p id="lightboxDesc" class="lightbox-desc">Descrição do projeto.</p>
+          </div>
+
+          <div class="lightbox-gallery-section" id="lightboxGallerySection" style="display: none;">
+            <div class="lightbox-gallery-title">Galeria de Artes (<span id="lightboxGalleryCount">0</span>)</div>
+            <div class="lightbox-gallery-thumbs" id="lightboxThumbs"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
