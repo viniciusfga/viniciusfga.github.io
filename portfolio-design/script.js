@@ -20,6 +20,7 @@ const prefersReducedMotion = window.matchMedia(
 (function mobileNav() {
   const toggle = document.getElementById("navToggle");
   const links = document.getElementById("mainNavLinks");
+  const nav = document.getElementById("mainNav");
   if (!toggle || !links) return;
 
   function close() {
@@ -27,12 +28,28 @@ const prefersReducedMotion = window.matchMedia(
     toggle.setAttribute("aria-expanded", "false");
   }
 
-  toggle.addEventListener("click", () => {
+  toggle.addEventListener("click", (e) => {
+    e.stopPropagation();
     const isOpen = links.classList.toggle("open");
     toggle.setAttribute("aria-expanded", String(isOpen));
   });
 
   links.querySelectorAll("a").forEach((a) => a.addEventListener("click", close));
+
+  // Fechar ao clicar fora do nav
+  document.addEventListener("click", (e) => {
+    if (nav && !nav.contains(e.target) && links.classList.contains("open")) {
+      close();
+    }
+  });
+
+  // Fechar com tecla Escape
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && links.classList.contains("open")) {
+      close();
+    }
+  });
+
   window.addEventListener("resize", () => {
     if (window.innerWidth > 900) close();
   });
@@ -179,16 +196,20 @@ if (prefersReducedMotion) {
   }
 })();
 
-/* ---------- Parallax leve na composição da hero ---------- */
+/* ---------- Parallax leve na composição da hero (apenas desktop) ---------- */
 if (!prefersReducedMotion) {
   const parallaxTarget = document.querySelector(".status-card");
   let ticking = false;
 
   window.addEventListener("scroll", () => {
+    if (window.innerWidth <= 900) {
+      if (parallaxTarget) parallaxTarget.style.transform = "";
+      return;
+    }
     if (ticking) return;
     ticking = true;
     requestAnimationFrame(() => {
-      if (parallaxTarget) {
+      if (parallaxTarget && window.innerWidth > 900) {
         const offset = window.scrollY;
         const shift = Math.min(offset * 0.12, 60);
         parallaxTarget.style.transform = `translateY(${shift}px)`;
@@ -598,4 +619,39 @@ function scrambleText(el, duration = 700) {
       prevImage();
     }
   });
+
+  // Gestos Touch (Swipe para Mobile e Tablet)
+  let touchStartX = 0;
+  let touchStartY = 0;
+  let touchStartTime = 0;
+
+  const mediaContainer = document.querySelector(".lightbox-media-container");
+  if (mediaContainer) {
+    mediaContainer.addEventListener("touchstart", (e) => {
+      if (e.touches.length === 1) {
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+        touchStartTime = Date.now();
+      }
+    }, { passive: true });
+
+    mediaContainer.addEventListener("touchend", (e) => {
+      if (e.changedTouches.length === 1) {
+        const touchEndX = e.changedTouches[0].clientX;
+        const touchEndY = e.changedTouches[0].clientY;
+        const diffX = touchEndX - touchStartX;
+        const diffY = touchEndY - touchStartY;
+        const timeDiff = Date.now() - touchStartTime;
+
+        // Se o gesto foi um swipe horizontal rápido
+        if (timeDiff < 500 && Math.abs(diffX) > 40 && Math.abs(diffX) > Math.abs(diffY) * 1.5) {
+          if (diffX < 0) {
+            nextImage(); // Deslizou para a esquerda -> Próxima
+          } else {
+            prevImage(); // Deslizou para a direita -> Anterior
+          }
+        }
+      }
+    }, { passive: true });
+  }
 })();
